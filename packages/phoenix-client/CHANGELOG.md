@@ -1,5 +1,12 @@
 # Changelog
 
+## [5.1.0](https://github.com/Arize-ai/phoenix/compare/arize-phoenix-client-v5.0.0...arize-phoenix-client-v5.1.0) (2026-12-16)
+
+
+### Features
+
+* **api:** expose opt-in project costs on existing REST routes ([#18441](https://github.com/Arize-ai/phoenix/issues/18441)) ([3074529](https://github.com/Arize-ai/phoenix/commit/3074529afcecb6234cd42c75bd0e4ff0b1cdbb9d))
+
 ## [5.0.0](https://github.com/Arize-ai/phoenix/compare/arize-phoenix-client-v4.0.0...arize-phoenix-client-v5.0.0) (2026-12-11)
 
 
